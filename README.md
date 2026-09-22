@@ -219,6 +219,11 @@ ChIP-seq, ATAC-seq related tools and genomics data analysis resources. Please, [
     Steinhauser, Sebastian, Nils Kurzawa, Roland Eils, and Carl Herrmann. “A Comprehensive Comparison of Tools for Differential ChIP-Seq Analysis,” n.d., 14.
 </details>
 
+- [MACS3](https://github.com/macs3-project/MACS) - additions include direct FRAG-file processing, barcode-restricted pseudobulk and cluster-level single-cell ATAC-seq analysis, hmmratac method for ATAC-seq, callvar module for variant calling, interface with Python/Jupyter, R/Bioconductor [MACSr](https://www.bioconductor.org/packages/MACSr/). <details>
+    <summary>Paper</summary>
+    Philippa Doherty, Qiang Hu, Zihan Zhuang, Hong Zhang, Sai Charan Penikalapati, Song Liu, Tao Liu, MACS3: A Peak-calling Platform for Bulk and Single-cell Regulatory Genomics, Genomics, Proteomics & Bioinformatics, 2026;, qzag097, https://doi.org/10.1093/gpbjnl/qzag097
+</details>
+
 - [LanceOtron](https://github.com/LHentges/LanceOtron) - deep learning-based peak caller from TF and histone ChIP-seq, ATAC-seq, DNAse-seq. Input - bigWig coverage file (+input, if available). Image recognition using wide and deep model (logistic regression producing enrichment scores, CNN, multilayer perceptron, Fig. 1c, Methods). Trained on hand-labeled data. Outperforms MACS2. Visualization using [MLV genome visualization](https://github.com/Hughes-Genome-Group/mlv) software. [Website](https://lanceotron.molbiol.ox.ac.uk/) with videos, documentation. <details>
     <summary>Paper</summary>
     Hentges, Lance D., Martin J. Sergeant, Damien J. Downes, Jim R. Hughes, and Stephen Taylor. "LanceOtron: a deep learning peak caller for ATAC-seq, ChIP-seq, and DNase-seq." bioRxiv (2021). https://doi.org/10.1101/2021.01.25.428108
